@@ -96,7 +96,7 @@
 .under-nav {height:12em}
 
 @media (max-width: 767px) {
-	.under-nav {height: 7em}}
+	.under-nav {height: 6em}}
 
 .footer {height: 6em}
 
@@ -118,6 +118,9 @@ h2 {font-family: Optima, sans-serif;
 h3 {font-family: Optima, sans-serif;
 	font-size: x-large;
 	margin: 2em 0em 0.5em 0em}
+
+@media (max-width: 767px) {
+	h3 {margin: 1em 0em 0.5em 0em}}
 
 p {font-family: Gill Sans, sans-serif;
 	font-size: x-large;
@@ -201,12 +204,17 @@ th, td {padding: 0.4em;
 	grid-template-areas: "overlay";
 	margin: 0 6em}
 
+@media (max-width: 767px) {
+	.heading-image-container{display: none}
+	}
+
 .heading-image-container > * {grid-area: overlay}
 
 .heading-image {max-width: 100%;
 	object-fit: cover;
 	width: auto;
-	margin: 0em 0em 0em 0em}
+	margin: 0em 0em 0em 0em;
+	height: 17em}
 
 .text-container-title {color: black;
 	background-color: snow;
@@ -214,7 +222,8 @@ th, td {padding: 0.4em;
 	align-self: start;
 	padding: 0.6em;
 	text-align: left;
-	font-size: xx-large}
+	font-size: xx-large;
+	margin: 1em 0em 0em 1em}
 
 .text-container-title h2 {margin: 0}
 
@@ -230,7 +239,29 @@ th, td {padding: 0.4em;
 .text-container-caption p {font-size: small;
 	margin: 0}
 
+.text-container-title-mobile {display: none}
+
+@media (max-width: 767px) {
+	.text-container-title-mobile{display: block;
+		margin: 0em 0em 0em 2em;
+		justify-self: left}
+	.text-container-title{display: none}
+	}
+
 .cv-block {margin: 2em 5em 3em 6em}
+
+@media (max-width: 767px) {
+	.cv-block {margin: 0em 2em 0em 2em}
+	}
+
+.desktop-table {display: block}
+
+.mobile-table {display: none}
+
+@media (max-width: 767px) {
+	.desktop-table {display: none}
+	.mobile-table {display: block}
+	}
 
 .cv-subheading {font-family: Optima, sans-serif;
 	font-weight: bold;
@@ -240,10 +271,37 @@ th, td {padding: 0.4em;
 
 .cv-cell-wide {max-width: 15em}
 
+.leftmost {text-align: center;
+	font-size: medium;
+	width: 6em}
+
+.poster-leftmost {text-align: center;
+	font-size: medium;
+	width: 6.5em}
+
+.mobile-p {margin: 0em 0em 0.25em 0em;
+	font-size: medium}
+
+.icon-br {display: none}
+
 .college-icon {max-width: 3em;
 	margin: 0em 0em 0em 0em}
 
-.poster-thumbnail{max-width: 5em;
+.college-icon-mobile {display: none;
+	max-width: 3em;
+	margin: 0.25em 0em 0.25em 0em;
+	justify-self: center}
+
+@media (max-width: 767px) {
+	.icon-br{display: block}
+	.icon-cell{display: none}
+	.college-icon {display: none}
+	.college-icon-mobile {display: block}
+	}
+
+
+
+.poster-thumbnail{max-width: 100%;
 	margin: 0}
 
 
@@ -253,13 +311,26 @@ th, td {padding: 0.4em;
 	margin: 0em 6em 3em 6em;
 	justify-content: flex-start}
 
+@media (max-width: 767px) {
+	.poster-div {display: none}
+	}
+
+.poster-div-mobile {display: none;
+	margin: 0em 3em 0em 3em}
+
+@media (max-width: 767px) {
+	.poster-div-mobile {display: block}
+	}
+
+.mobile-thumbnail {max-width: 70%;
+	border: solid black}
+
 .poster-box {flex: 1 1 22em;
 	max-width: 100%;
 	margin: 0}
 
-.poster-cell {max-width:17em; 
-	min-width: 11em;
-	vertical-align: top}
+.poster-cell {width: 7.5em;
+	vertical-align: center}
 
 .poster-cell img {margin-top: 1.5em}
 
