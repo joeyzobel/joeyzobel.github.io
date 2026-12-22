@@ -257,9 +257,11 @@ th, td {padding: 0.4em;
 	.cv-block-mobile {display: block}
 	}
 
-.desktop-table {display: block}
+.desktop-table {display: block;
+	border-spacing: 0.20em 0em}
 
-.mobile-table {display: none}
+.mobile-table {display: none;
+	border-spacing: 0.20em 0em}
 
 @media (max-width: 767px) {
 	.desktop-table {display: none}
