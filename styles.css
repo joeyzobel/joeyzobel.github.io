@@ -249,9 +249,12 @@ th, td {padding: 0.4em;
 	}
 
 .cv-block {margin: 2em 5em 3em 6em}
+.cv-block-mobile {margin: 0em 2em 0em 2em;
+	display: none}
 
 @media (max-width: 767px) {
 	.cv-block {margin: 0em 2em 0em 2em}
+	.cv-block-mobile {display: block}
 	}
 
 .desktop-table {display: block}
